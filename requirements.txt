@@ -1,0 +1,9 @@
+streamlit
+PyPDF2
+spacy
+SpeechRecognition
+streamlit-webrtc
+opencv-python
+numpy
+deepface
+pyaudio  # For Windows: pip install pipwin && pipwin install pyaudio
